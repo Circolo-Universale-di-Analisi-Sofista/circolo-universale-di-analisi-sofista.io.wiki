@@ -1,0 +1,3 @@
+Un Cloudflare Worker è una piattaforma di serverless computing che consente di eseguire codice JavaScript in risposta a eventi specifici, come una richiesta HTTP o una modifica in un database. I Cloudflare Worker vengono utilizzati per costruire e distribuire applicazioni e microservizi, manipolare e trasformare i dati o estendere e migliorare le funzionalità di un sito web o di un altro servizio basato sul web.
+
+I Worker di Cloudflare vengono eseguiti nel cloud, su una rete globale di data center, e sono progettati per essere veloci, scalabili e affidabili. Vengono eseguiti in un ambiente sandbox sicuro e possono essere attivati da un'ampia gamma di eventi, tra cui richieste HTTP, connessioni WebSocket ed eventi provenienti da API o database esterni.
